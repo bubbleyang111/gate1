@@ -1,0 +1,2 @@
+keepalive: 2026-12-17
+Purpose: reset GitHub 60-day repository-inactivity timer so the scheduled "VPN Gate Node Check" workflow is not auto-disabled.
